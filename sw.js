@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'it-portal-v1';
+const CACHE_VERSION = 'it-portal-v2';
 const SHELL = [
   './',
   './index.html',
